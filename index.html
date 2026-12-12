@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Md. Aminul Islam — Backend Software Engineer</title>
+  <meta name="description" content="Backend Software Engineer with 5+ years building scalable, high-performance systems with PHP (Laravel) and Node.js. REST APIs, MySQL/PostgreSQL, Docker, telecom & billing platforms." />
+  <meta name="author" content="Md. Aminul Islam" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Md. Aminul Islam — Backend Software Engineer" />
+  <meta property="og:description" content="5+ years building reliable backend systems with PHP & Node.js. REST APIs, databases, Docker." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark">MA</span>
+        <span class="brand-name">Aminul Islam</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <a class="btn btn-sm btn-primary nav-cv" href="assets/Md_Aminul_Islam_CV.pdf" download>Download CV</a>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Open to backend roles · Remote / Relocation</p>
+          <h1>Md. Aminul Islam</h1>
+          <p class="hero-role">Backend Software Engineer</p>
+          <p class="hero-lead">
+            5+ years building <strong>scalable, high-performance</strong> systems with
+            <strong>PHP&nbsp;(Laravel)</strong> and <strong>Node.js</strong>. I design clean REST APIs,
+            manage MySQL/MSSQL/PostgreSQL, and ship with Docker.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="assets/Md_Aminul_Islam_CV.pdf" download>Download CV</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="socials" aria-label="Social links">
+            <li><a href="https://github.com/aminulemrul" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.6-1.3-1.6-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5Z"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/md-aminul-islam-emrul-b19535147/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9Z"/></svg></a></li>
+            <li><a href="https://bitbucket.org/aminul_emrul" target="_blank" rel="noopener" aria-label="Bitbucket" title="Bitbucket"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 3a.8.8 0 0 0-.8.9l2.9 17.2c.1.5.5.9 1 .9h12.6c.4 0 .7-.3.8-.7l2.7-17.4a.8.8 0 0 0-.8-.9H2.6Zm12.9 12.2H8.6l-1-5.3h8.9l-1 5.3Z"/></svg></a></li>
+            <li><a href="mailto:emrulcse66@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1Zm.9 2L12 12.8 20.1 7.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+          </ul>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="terminal-title">aminul@dev ~ %</span>
+            </div>
+            <pre class="terminal-body"><span class="c-prompt">$</span> whoami
+<span class="c-out">backend-software-engineer</span>
+<span class="c-prompt">$</span> cat focus.txt
+<span class="c-out">I build <span class="typed" id="typed"></span><span class="cursor">▋</span></span>
+<span class="c-prompt">$</span> ls skills/
+<span class="c-out c-tags">PHP  Node.js  Laravel  PostgreSQL  Docker</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow">01 — About</p>
+        <h2 class="section-title">Backend engineer focused on reliable, scalable systems</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a backend software engineer with <strong>5+ years</strong> of experience delivering
+              scalable, high-performance systems using <strong>PHP</strong> (Laravel, CodeIgniter, Slim) and
+              <strong>Node.js</strong> (Express, Fastify, Hapi). I design clean, efficient RESTful APIs,
+              manage <strong>MySQL, MSSQL and PostgreSQL</strong> databases, and streamline deployments
+              with <strong>Docker</strong>.
+            </p>
+            <p>
+              My work spans <strong>telecom, ISP billing, POS, HR and inventory</strong> systems.
+              I'm detail-oriented and collaborative, and I debug and monitor with tools like
+              <strong>Kibana</strong> — driven to build solutions that are reliable, maintainable and
+              built to scale.
+            </p>
+          </div>
+          <ul class="fact-grid reveal">
+            <li><span class="fact-num">5+</span><span class="fact-label">Years experience</span></li>
+            <li><span class="fact-num">8</span><span class="fact-label">Production systems</span></li>
+            <li><span class="fact-num">3</span><span class="fact-label">Companies</span></li>
+            <li><span class="fact-num">Dhaka</span><span class="fact-label">Bangladesh · open to relocation</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section alt" id="experience">
+      <div class="container">
+        <p class="eyebrow">02 — Experience</p>
+        <h2 class="section-title">Where I've worked</h2>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Software Engineer <span class="at">· Portonics Ltd, Dhaka</span></h3>
+              <span class="period">Aug 2024 — Present</span>
+            </div>
+            <p>Backend engineer in PHP and Node.js, collaborating with teams to build and enhance RESTful services, optimise code, and improve the scalability, reliability and maintainability of application architectures.</p>
+            <p class="tl-project"><strong>Telecom Mobile Apps — ROBI, AIRTEL, ATOM:</strong> backend for user onboarding, offer management, balance inquiry and usage analytics; third-party API integration; high availability; monitoring with Kibana.</p>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>Hapi</span><span>Fastify</span><span>PHP</span><span>Docker</span><span>PostgreSQL</span><span>Kibana</span></div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Software Engineer <span class="at">· @Line Reflection Ltd, Dhaka</span></h3>
+              <span class="period">Sep 2019 — Jul 2024</span>
+            </div>
+            <p>Partnered with design and development teams to maintain the platform, ship new features, build RESTful services, and debug and optimise existing code for scale.</p>
+            <p class="tl-project"><strong>HR Management, Inventory &amp; Asset systems:</strong> onboarding, attendance, leave and payroll with RBAC; real-time stock tracking and supplier management; asset lifecycle and maintenance scheduling.</p>
+            <div class="tags"><span>PHP</span><span>Laravel</span><span>CodeIgniter</span><span>Node.js</span><span>React</span><span>D3.js</span><span>MySQL</span><span>MSSQL</span></div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-head">
+              <h3>Software Developer <span class="at">· 2RA Technology Ltd, Dhaka</span></h3>
+              <span class="period">Sep 2018 — Aug 2019</span>
+            </div>
+            <p>Designed and developed multiple projects, contributing features, solving complex problems, and integrating third-party payment APIs.</p>
+            <p class="tl-project"><strong>ISP Billing &amp; POS systems:</strong> customer management, invoicing, usage tracking and payment-gateway integration; point-of-sale with real-time inventory, sales and receipts.</p>
+            <div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>MSSQL</span><span>jQuery</span><span>AJAX</span><span>REST API</span></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="eyebrow">03 — Projects</p>
+        <h2 class="section-title">Selected work</h2>
+        <div class="filters" role="tablist" aria-label="Filter projects">
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+          <button class="chip" data-filter="php" role="tab" aria-selected="false">PHP</button>
+          <button class="chip" data-filter="node" role="tab" aria-selected="false">Node.js</button>
+          <button class="chip" data-filter="api" role="tab" aria-selected="false">APIs</button>
+          <button class="chip" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+        </div>
+        <div class="cards" id="projectGrid">
+          <article class="card reveal" data-cats="backend node api">
+            <h3>Telecom Mobile Apps</h3>
+            <p class="card-meta">ROBI · AIRTEL · ATOM</p>
+            <p>Backend services for user onboarding, offer management, balance inquiry and usage analytics — built for high availability with third-party integrations and Kibana monitoring.</p>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>Hapi</span><span>Fastify</span><span>Docker</span><span>PostgreSQL</span></div>
+          </article>
+          <article class="card reveal" data-cats="backend php">
+            <h3>HR Management System</h3>
+            <p class="card-meta">Customized platform</p>
+            <p>Employee onboarding, attendance tracking, leave management and payroll processing with role-based access control.</p>
+            <div class="tags"><span>PHP</span><span>Laravel</span><span>CodeIgniter</span><span>MySQL</span></div>
+          </article>
+          <article class="card reveal" data-cats="backend php node">
+            <h3>Inventory System</h3>
+            <p class="card-meta">Real-time stock control</p>
+            <p>Inventory tracking, stock alerts and supplier management with real-time data updates across the business.</p>
+            <div class="tags"><span>PHP</span><span>Node.js</span><span>MySQL</span><span>MSSQL</span></div>
+          </article>
+          <article class="card reveal" data-cats="backend php frontend">
+            <h3>Asset Management System</h3>
+            <p class="card-meta">Lifecycle &amp; maintenance</p>
+            <p>Asset registration, maintenance scheduling and lifecycle monitoring with interactive D3.js visualisations.</p>
+            <div class="tags"><span>PHP</span><span>React</span><span>D3.js</span><span>MySQL</span></div>
+          </article>
+          <article class="card reveal" data-cats="backend php api">
+            <h3>ISP Billing Software</h3>
+            <p class="card-meta">End-to-end billing</p>
+            <p>Complete billing solution for ISPs: customer management, invoice generation, usage tracking and payment-gateway integration.</p>
+            <div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST API</span></div>
+          </article>
+          <article class="card reveal" data-cats="backend php api">
+            <h3>POS Software</h3>
+            <p class="card-meta">Point of sale</p>
+            <p>Point-of-sale system with real-time inventory, sales tracking, receipt generation and multi-user access control.</p>
+            <div class="tags"><span>PHP</span><span>Laravel</span><span>MSSQL</span><span>jQuery</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <p class="eyebrow">04 — Skills</p>
+        <h2 class="section-title">Tools I work with</h2>
+        <div class="skill-grid">
+          <div class="skill-group reveal">
+            <h3>Languages &amp; Frameworks</h3>
+            <div class="tags"><span>PHP</span><span>Laravel</span><span>CodeIgniter</span><span>Slim</span><span>Flight</span><span>Node.js</span><span>Express</span><span>Fastify</span><span>Hapi</span><span>JavaScript</span><span>React</span><span>jQuery</span><span>D3.js</span><span>AJAX</span></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Databases</h3>
+            <div class="tags"><span>MySQL</span><span>MSSQL</span><span>PostgreSQL</span></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>DevOps &amp; Tools</h3>
+            <div class="tags"><span>Docker</span><span>Git</span><span>GitHub</span><span>Bitbucket</span><span>Nginx</span><span>Apache</span><span>cPanel</span><span>Kibana</span><span>Agile / Scrum</span></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Web &amp; APIs</h3>
+            <div class="tags"><span>REST API</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>Tailwind CSS</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <p class="eyebrow">05 — Education</p>
+        <h2 class="section-title">Education</h2>
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <h3>B.Sc in Computer Science &amp; Engineering</h3>
+            <p class="card-meta">Dhaka International University, Dhaka</p>
+            <p class="period">Apr 2016 — Apr 2020</p>
+          </div>
+          <div class="edu-card reveal">
+            <h3>Diploma in Computer Science</h3>
+            <p class="card-meta">Rangpur Polytechnic Institute, Rangpur</p>
+            <p class="period">2011 — 2015</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">06 — Contact</p>
+        <h2 class="section-title">Let's build something reliable</h2>
+        <p class="contact-lead">Open to backend engineering roles — remote or relocation. The fastest way to reach me is email.</p>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyEmail" type="button" data-email="emrulcse66@gmail.com">Copy email</button>
+          <a class="btn btn-ghost" href="mailto:emrulcse66@gmail.com">emrulcse66@gmail.com</a>
+          <a class="btn btn-ghost" href="tel:+8801761065670">+880 1761 065670</a>
+        </div>
+        <ul class="socials center" aria-label="Social links">
+          <li><a href="https://github.com/aminulemrul" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/md-aminul-islam-emrul-b19535147/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://bitbucket.org/aminul_emrul" target="_blank" rel="noopener">Bitbucket</a></li>
+          <li><a href="assets/Md_Aminul_Islam_CV.pdf" download>Download CV</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Md. Aminul Islam</span>
+      <span>Built with plain HTML, CSS &amp; JavaScript · Dhaka, Bangladesh</span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
